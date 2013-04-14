@@ -1,0 +1,183 @@
+object FrmRelPrincipal: TFrmRelPrincipal
+  Left = 248
+  Top = 142
+  BorderStyle = bsDialog
+  Caption = 'Gerenciador de Impresão'
+  ClientHeight = 139
+  ClientWidth = 360
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  OnShow = FormShow
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Bevel1: TBevel
+    Left = 11
+    Top = 13
+    Width = 337
+    Height = 113
+    Shape = bsFrame
+  end
+  object Label1: TLabel
+    Left = 63
+    Top = 21
+    Width = 70
+    Height = 13
+    Caption = 'Data Inicial:'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlue
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 199
+    Top = 21
+    Width = 63
+    Height = 13
+    Caption = 'Data Final:'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlue
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object BitBtn1: TBitBtn
+    Left = 24
+    Top = 69
+    Width = 89
+    Height = 33
+    Caption = '&Imprimir'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlue
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+    TabOrder = 0
+    OnClick = BitBtn1Click
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000120B0000120B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00300000000000
+      0003377777777777777308888888888888807F33333333333337088888888888
+      88807FFFFFFFFFFFFFF7000000000000000077777777777777770F8F8F8F8F8F
+      8F807F333333333333F708F8F8F8F8F8F9F07F333333333337370F8F8F8F8F8F
+      8F807FFFFFFFFFFFFFF7000000000000000077777777777777773330FFFFFFFF
+      03333337F3FFFF3F7F333330F0000F0F03333337F77773737F333330FFFFFFFF
+      03333337F3FF3FFF7F333330F00F000003333337F773777773333330FFFF0FF0
+      33333337F3F37F3733333330F08F0F0333333337F7337F7333333330FFFF0033
+      33333337FFFF7733333333300000033333333337777773333333}
+    NumGlyphs = 2
+  end
+  object BitBtn2: TBitBtn
+    Left = 128
+    Top = 69
+    Width = 89
+    Height = 33
+    Caption = '&Visualizar'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlue
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+    TabOrder = 1
+    OnClick = BitBtn2Click
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000120B0000120B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00333330000000
+      00003333377777777777333330FFFFFFFFF03FF3F7FFFF33FFF7003000000FF0
+      00F077F7777773F77737E00FBFBFB0FFFFF07773333FF7FF33F7E0FBFB00000F
+      F0F077F333777773F737E0BFBFBFBFB0FFF077F3333FFFF733F7E0FBFB00000F
+      F0F077F333777773F737E0BFBFBFBFB0FFF077F33FFFFFF733F7E0FB0000000F
+      F0F077FF777777733737000FB0FFFFFFFFF07773F7F333333337333000FFFFFF
+      FFF0333777F3FFF33FF7333330F000FF0000333337F777337777333330FFFFFF
+      0FF0333337FFFFFF7F37333330CCCCCC0F033333377777777F73333330FFFFFF
+      0033333337FFFFFF773333333000000003333333377777777333}
+    NumGlyphs = 2
+  end
+  object BitBtn3: TBitBtn
+    Left = 232
+    Top = 69
+    Width = 89
+    Height = 33
+    Caption = 'Impr&esoras'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlue
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+    TabOrder = 2
+    OnClick = BitBtn3Click
+    Glyph.Data = {
+      76010000424D7601000000000000760000002800000020000000100000000100
+      04000000000000010000120B0000120B00001000000000000000000000000000
+      800000800000008080008000000080008000808000007F7F7F00BFBFBF000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00555550FF0559
+      1950555FF75F7557F7F757000FF055591903557775F75557F77570FFFF055559
+      1933575FF57F5557F7FF0F00FF05555919337F775F7F5557F7F700550F055559
+      193577557F7F55F7577F07550F0555999995755575755F7FFF7F5570F0755011
+      11155557F755F777777555000755033305555577755F75F77F55555555503335
+      0555555FF5F75F757F5555005503335505555577FF75F7557F55505050333555
+      05555757F75F75557F5505000333555505557F777FF755557F55000000355557
+      07557777777F55557F5555000005555707555577777FF5557F55553000075557
+      0755557F7777FFF5755555335000005555555577577777555555}
+    NumGlyphs = 2
+  end
+  object Data1: TDateTimePicker
+    Left = 63
+    Top = 37
+    Width = 100
+    Height = 21
+    CalAlignment = dtaLeft
+    Date = 36465.6804365741
+    Time = 36465.6804365741
+    DateFormat = dfShort
+    DateMode = dmComboBox
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    Kind = dtkDate
+    ParseInput = False
+    ParentFont = False
+    TabOrder = 3
+  end
+  object Data2: TDateTimePicker
+    Left = 199
+    Top = 37
+    Width = 100
+    Height = 21
+    CalAlignment = dtaLeft
+    Date = 36465.6808313657
+    Time = 36465.6808313657
+    DateFormat = dfShort
+    DateMode = dmComboBox
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    Kind = dtkDate
+    ParseInput = False
+    ParentFont = False
+    TabOrder = 4
+  end
+  object PrintSetup: TPrinterSetupDialog
+    Left = 24
+    Top = 16
+  end
+end
